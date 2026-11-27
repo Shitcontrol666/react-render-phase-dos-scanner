@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # react-render-phase-dos-scanner
 
 AST scanner that finds **render-phase throw-sites** in React codebases — the sink
