@@ -1,0 +1,16 @@
+{
+  "name": "react-render-phase-dos-scanner",
+  "version": "1.0.0",
+  "description": "AST scanner for render-phase throw-sites in React codebases (JSON.parse / JSON.stringify / null-unsafe chains)",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "scan": "node src/cli.mjs"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.26.0",
+    "@babel/traverse": "^7.26.0",
+    "@babel/types": "^7.26.0"
+  }
+}
