@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # react-render-phase-dos-scanner
 
 AST scanner that finds **render-phase throw-sites** in React codebases — the sink
@@ -65,3 +66,6 @@ published in the accompanying research write-up.
 ## License
 
 MIT
+=======
+# react-render-phase-dos-scanner
+>>>>>>> c71671aedbec2aefe2db4adad60ee18dc133d48d
