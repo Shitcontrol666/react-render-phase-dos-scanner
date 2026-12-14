@@ -7,6 +7,9 @@ parsed during React render → unhandled exception → component tree unmounted)
 Built on `@babel/parser` + `@babel/traverse`. No runtime dependency on the scanned
 projects; reads source files as text.
 
+Full write-up: **[React Render-Phase DoS: Crashing Apps with Unvalidated User
+Content](https://shitcontrol666.github.io/react-render-phase-dos-article/)**.
+
 ## What it detects
 
 | Category | Pattern | Exception at the other end |
@@ -65,6 +68,3 @@ published in the accompanying research write-up.
 ## License
 
 MIT
-=======
-# react-render-phase-dos-scanner
->>>>>>> c71671aedbec2aefe2db4adad60ee18dc133d48d
